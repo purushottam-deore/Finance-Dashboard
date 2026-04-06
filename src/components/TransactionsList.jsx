@@ -19,7 +19,7 @@ export default function TransactionsList({ setEditData, setOpen }) {
         placeholder="Search category..."
         value={search}
         onChange={(e) => setSearch(e.target.value)}
-        className="border p-2 rounded w-full mb-4"
+        className="border p-2 dark:bg-gray-800 rounded w-full mb-4"
       />
 
       {filteredTransactions.map((t) => (
