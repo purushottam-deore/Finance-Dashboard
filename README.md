@@ -7,7 +7,7 @@ This project allows users to track income, expenses, and financial insights with
 
 ## 🚀 Live Demo
 
-*(Add your deployed link here)*
+*https://finance-dashboard-two-snowy.vercel.app/*
 
 ---
 
