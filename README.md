@@ -119,8 +119,8 @@ npm run dev
 
 **Purushottam Deore**
 
-* GitHub: https://github.com/YOUR_USERNAME
-* LinkedIn: *(Add link)*
+* GitHub: https://github.com/purushottam-deore
+* LinkedIn: https://www.linkedin.com/in/purushottam-deore/
 
 ---
 
